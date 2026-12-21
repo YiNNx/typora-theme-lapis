@@ -38,6 +38,7 @@
     --window-border: 1px solid var(--bg-color);
     --control-text-hover-color: var(--text-color);
     --rawblock-edit-panel-bd: var(--block-bg-color);
+    --mermaid-theme: dark;
 }
 
 /*
@@ -219,6 +220,14 @@ table.md-table.md-table td {
 
 pre.md-meta-block {
     background: var(--quote-block-bg-color);
+}
+
+/*
+ * Mermaid / Diagrams
+ */
+
+#write .md-focus .md-diagram-panel {
+    border-color: var(--header-span-color);
 }
 
 /* 
