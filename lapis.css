@@ -716,6 +716,13 @@ pre.md-fences-advanced.md-focus .md-fences-adv-panel {
     border-radius: .8rem;
 }
 
+.md-diagram-panel {
+    font-size: 1rem;
+    word-break: normal;
+    word-wrap: normal;
+    text-align: center;
+}
+
 /*
  * Scrollbar
  */
